@@ -568,6 +568,14 @@
    "monthKey": "2026-11",
    "ts": 1795649471565,
    "auto": true
+  },
+  "q05bznvimx7h4gzt": {
+   "desc": "Uitje",
+   "type": "uitgave",
+   "amount": 42.17,
+   "date": "3-12-2026",
+   "iso": "2026-12-03",
+   "ts": 1796297452553
   }
  }
 }
