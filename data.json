@@ -576,6 +576,14 @@
    "date": "3-12-2026",
    "iso": "2026-12-03",
    "ts": 1796297452553
+  },
+  "np3unmzpmxg9ofc1": {
+   "desc": "Overschot merch",
+   "type": "inkomst",
+   "amount": 0.16,
+   "date": "9-12-2026",
+   "iso": "2026-12-09",
+   "ts": 1796829142177
   }
  }
 }
