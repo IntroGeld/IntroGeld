@@ -584,6 +584,14 @@
    "date": "9-12-2026",
    "iso": "2026-12-09",
    "ts": 1796829142177
+  },
+  "p7lukhbbmxhkbx8m": {
+   "desc": "CY voor box Jens",
+   "type": "uitgave",
+   "amount": 13,
+   "date": "10-12-2026",
+   "iso": "2026-12-10",
+   "ts": 1796907500806
   }
  }
 }
