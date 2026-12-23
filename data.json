@@ -621,6 +621,17 @@
    "monthKey": "2026-12",
    "ts": 1798035722879,
    "auto": true
+  },
+  "0d0h2mkemy0rq28r": {
+   "desc": "Contributie - Cleo (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "24-12-2026",
+   "iso": "2026-12-23",
+   "memberId": "176xwsbdmwt6gs1m",
+   "monthKey": "2026-12",
+   "ts": 1798068775131,
+   "auto": true
   }
  }
 }
