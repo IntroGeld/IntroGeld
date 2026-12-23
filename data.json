@@ -609,6 +609,17 @@
    "date": "17-12-2026",
    "iso": "2026-12-17",
    "ts": 1797526746949
+  },
+  "xx972gccmy081myn": {
+   "desc": "Contributie - Linde (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "23-12-2026",
+   "iso": "2026-12-23",
+   "memberId": "byjjmiqdmv9p74ka",
+   "monthKey": "2026-12",
+   "ts": 1798035722879,
+   "auto": true
   }
  }
 }
