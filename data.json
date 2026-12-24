@@ -29,7 +29,8 @@
    "anys": 0,
    "payments": {
     "2026-11": 1,
-    "2026-10": 1
+    "2026-10": 1,
+    "2026-12": 1
    }
   },
   "2pg4dmjjmv9p6j9k": {
@@ -656,6 +657,28 @@
    "memberId": "2pg4dmjjmv9p6j9k",
    "monthKey": "2026-12",
    "ts": 1798070868875,
+   "auto": true
+  },
+  "tks65qrmmy1pie9j": {
+   "desc": "Contributie - Oscar (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "24-12-2026",
+   "iso": "2026-12-24",
+   "memberId": "oakfxpz3mwt6h7fa",
+   "monthKey": "2026-12",
+   "ts": 1798125524407,
+   "auto": true
+  },
+  "ucxbbvhsmy1piehq": {
+   "desc": "Contributie - Olivier (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "24-12-2026",
+   "iso": "2026-12-24",
+   "memberId": "7cwc82v0mv9p6cj3",
+   "monthKey": "2026-12",
+   "ts": 1798125524702,
    "auto": true
   }
  }
