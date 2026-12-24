@@ -178,7 +178,8 @@
    "name": "Stijn",
    "anys": 0,
    "payments": {
-    "2026-11": 1
+    "2026-11": 1,
+    "2026-12": 1
    }
   }
  },
@@ -704,6 +705,28 @@
    "memberId": "0ti1m1ibmv9p6rh6",
    "monthKey": "2026-12",
    "ts": 1798125535074,
+   "auto": true
+  },
+  "388e2fvxmy1piu63": {
+   "desc": "Contributie - Maud (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "24-12-2026",
+   "iso": "2026-12-24",
+   "memberId": "hj5htahnmwt6he4l",
+   "monthKey": "2026-12",
+   "ts": 1798125545019,
+   "auto": true
+  },
+  "d5z4pedqmy1piv6l": {
+   "desc": "Contributie - Stijn (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "24-12-2026",
+   "iso": "2026-12-24",
+   "memberId": "uxvdktlmmwuod2qv",
+   "monthKey": "2026-12",
+   "ts": 1798125546333,
    "auto": true
   }
  }
