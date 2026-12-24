@@ -63,7 +63,8 @@
    "anys": 0,
    "payments": {
     "2026-10": 1,
-    "2026-11": 1
+    "2026-11": 1,
+    "2026-12": 1
    }
   },
   "wivo2bj0mv9p6ykj": {
@@ -691,6 +692,17 @@
    "memberId": "znqgcha9mwt6gfll",
    "monthKey": "2026-12",
    "ts": 1798125533581,
+   "auto": true
+  },
+  "ywrlsya1my1pimhu": {
+   "desc": "Contributie - Kaja (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "24-12-2026",
+   "iso": "2026-12-24",
+   "memberId": "0ti1m1ibmv9p6rh6",
+   "monthKey": "2026-12",
+   "ts": 1798125535074,
    "auto": true
   }
  }
