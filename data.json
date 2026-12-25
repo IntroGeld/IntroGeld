@@ -801,17 +801,6 @@
    "monthKey": "2026-12",
    "ts": 1798209551832,
    "auto": true
-  },
-  "zdnwma0nmy35fwwt": {
-   "desc": "Contributie - Daan (december 2026)",
-   "type": "inkomst",
-   "amount": 35.26,
-   "date": "25-12-2026",
-   "iso": "2026-12-25",
-   "memberId": "x406kqifmv9p66a7",
-   "monthKey": "2026-12",
-   "ts": 1798212748637,
-   "auto": true
   }
  }
 }
