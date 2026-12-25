@@ -777,6 +777,17 @@
    "monthKey": "2026-12",
    "ts": 1798200389375,
    "auto": true
+  },
+  "g6w1tjp6my2zc5jo": {
+   "desc": "Contributie - Tycho (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "25-12-2026",
+   "iso": "2026-12-25",
+   "memberId": "4wrw7puumwt6jb02",
+   "monthKey": "2026-12",
+   "ts": 1798202495508,
+   "auto": true
   }
  }
 }
