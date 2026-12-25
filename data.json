@@ -741,6 +741,17 @@
    "monthKey": "2026-12",
    "ts": 1798125548011,
    "auto": true
+  },
+  "neq7zr1vmy2vix54": {
+   "desc": "Contributie - Abel (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "25-12-2026",
+   "iso": "2026-12-25",
+   "memberId": "fzitmo3nmwt6gh2r",
+   "monthKey": "2026-12",
+   "ts": 1798196092744,
+   "auto": true
   }
  }
 }
