@@ -753,6 +753,17 @@
    "monthKey": "2026-12",
    "ts": 1798196092744,
    "auto": true
+  },
+  "cyw90pycmy2y2ylb": {
+   "desc": "Contributie - Mariecke (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "25-12-2026",
+   "iso": "2026-12-25",
+   "memberId": "wivo2bj0mv9p6ykj",
+   "monthKey": "2026-12",
+   "ts": 1798200386975,
+   "auto": true
   }
  }
 }
