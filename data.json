@@ -6,7 +6,7 @@
    "payments": {
     "2026-11": 0,
     "2026-10": 1,
-    "2026-12": 1
+    "2026-12": 0
    }
   },
   "kgi8zamgmv9p691a": {
@@ -800,17 +800,6 @@
    "memberId": "h0bm49vnmwt6glpi",
    "monthKey": "2026-12",
    "ts": 1798209551832,
-   "auto": true
-  },
-  "sv7fmv16my35g4pn": {
-   "desc": "Contributie - Daan (december 2026)",
-   "type": "inkomst",
-   "amount": 35.26,
-   "date": "25-12-2026",
-   "iso": "2026-12-25",
-   "memberId": "x406kqifmv9p66a7",
-   "monthKey": "2026-12",
-   "ts": 1798212758747,
    "auto": true
   }
  }
