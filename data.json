@@ -94,7 +94,8 @@
    "anys": 0,
    "payments": {
     "2026-10": 1,
-    "2026-11": 1
+    "2026-11": 1,
+    "2026-12": 1
    }
   },
   "znqgcha9mwt6gfll": {
@@ -825,6 +826,28 @@
    "memberId": "mfhfjudamwt6h52m",
    "monthKey": "2026-12",
    "ts": 1798227139240,
+   "auto": true
+  },
+  "xddum2idmy756s42": {
+   "desc": "Contributie - Imme (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "28-12-2026",
+   "iso": "2026-12-28",
+   "memberId": "35qyjy5vmwt6gjh0",
+   "monthKey": "2026-12",
+   "ts": 1798454187218,
+   "auto": true
+  },
+  "wceo7yzwmy756str": {
+   "desc": "Contributie - Leonie (december 2026)",
+   "type": "inkomst",
+   "amount": 35.26,
+   "date": "28-12-2026",
+   "iso": "2026-12-28",
+   "memberId": "5ay6n46pmv9p7hyh",
+   "monthKey": "2026-12",
+   "ts": 1798454188143,
    "auto": true
   }
  }
